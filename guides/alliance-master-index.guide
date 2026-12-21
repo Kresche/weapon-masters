@@ -12,7 +12,7 @@ why Complete Alliance directory: Stormwind (Woo Ping), Ironforge (Buliwyf & Bixi
 step Stormwind — Woo Ping (Trade District)
   zone Stormwind City
   tip Woo Ping (Weller's Arsenal, 63.8, 69.0) trains: 1H & 2H Swords (10s), Daggers (10s), Crossbows (10s), Staves (10s), Polearms (1g, Lvl 20).
-  note Tip: Search any weapon name (e.g. "Polearms") or trainer name in /polestar guides to open that skill's dedicated auto-routing guide.
+  note Tip: Search any weapon name (e.g. Polearms) or trainer name in /polestar guides to open that skill's dedicated auto-routing guide.
   goto 63.8,69.0 "Stormwind - Woo Ping (Swords, Daggers, Crossbows, Staves, Polearms)"
 
 step Ironforge — Buliwyf Stonehand & Bixi Wobblebonk
