@@ -1,0 +1,16 @@
+guide weapon-masters/horde-thrown
+title Weapon Skill: Thrown — Sayoc, Hanashi
+faction Horde
+levels 1-60
+zone Orgrimmar
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords thrown, throwing, throwing weapons, sayoc, hanashi, orgrimmar, weapon master
+why 10s — Orgrimmar only: Sayoc or Hanashi (Valley of Honor, 81.5, 19.6). Classes: Warrior, Rogue.
+
+step Orgrimmar — Sayoc or Hanashi (10s)
+  zone Orgrimmar
+  tip Sayoc and Hanashi (Arms of Legend, Valley of Honor) are the ONLY Horde trainers for Thrown (10s).
+  note Eligible classes: Warrior, Rogue.
+  goto 81.5,19.6 "Orgrimmar - Sayoc & Hanashi (Thrown)"

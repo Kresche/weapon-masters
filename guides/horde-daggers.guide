@@ -1,0 +1,19 @@
+guide weapon-masters/horde-daggers
+title Weapon Skill: Daggers — Sayoc, Archibald
+faction Horde
+levels 1-60
+zone Orgrimmar
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords dagger, daggers, sayoc, archibald, orgrimmar, undercity, weapon master
+why 10s — Auto-routes to nearest: Orgrimmar (Sayoc, 81.5, 19.6) or Undercity (Archibald, 57.3, 32.8).
+
+step Nearest Dagger Trainer (10s)
+  zone Orgrimmar
+  tip Daggers cost 10s. Options: Orgrimmar (Sayoc, Valley of Honor 81.5, 19.6 — note Hanashi does NOT teach Daggers) or Undercity (Archibald, War Quarter 57.3, 32.8).
+  note Eligible classes: Warrior, Hunter, Rogue, Priest, Shaman, Mage, Warlock, Druid.
+  zone Orgrimmar
+  goto 81.5,19.6 "Orgrimmar - Sayoc (Daggers)" nearest
+  zone Undercity
+  goto 57.3,32.8 "Undercity - Archibald (Daggers)" nearest

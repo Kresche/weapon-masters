@@ -1,0 +1,19 @@
+guide weapon-masters/horde-staves
+title Weapon Skill: Staves — Sayoc, Hanashi, Ansekhwa
+faction Horde
+levels 1-60
+zone Orgrimmar
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords staff, staves, sayoc, hanashi, ansekhwa, orgrimmar, thunder bluff, weapon master
+why 10s — Auto-routes to nearest: Orgrimmar (Sayoc/Hanashi, 81.5, 19.6) or Thunder Bluff (Ansekhwa, 40.9, 62.7).
+
+step Nearest Staves Trainer (10s)
+  zone Orgrimmar
+  tip Staves cost 10s. Options: Orgrimmar (Sayoc or Hanashi, Valley of Honor 81.5, 19.6) or Thunder Bluff (Ansekhwa, Lower Rise 40.9, 62.7).
+  note Eligible classes: Warrior, Hunter, Priest, Shaman, Mage, Warlock, Druid.
+  zone Orgrimmar
+  goto 81.5,19.6 "Orgrimmar - Sayoc & Hanashi (Staves)" nearest
+  zone Thunder Bluff
+  goto 40.9,62.7 "Thunder Bluff - Ansekhwa (Staves)" nearest

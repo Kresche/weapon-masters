@@ -1,0 +1,16 @@
+guide weapon-masters/horde-fist-weapons
+title Weapon Skill: Fist Weapons — Sayoc
+faction Horde
+levels 1-60
+zone Orgrimmar
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords fist, fist weapons, unarmed, sayoc, orgrimmar, weapon master
+why 10s — Orgrimmar only: Sayoc (Valley of Honor, 81.5, 19.6). Classes: Warrior, Hunter, Rogue, Shaman, Druid.
+
+step Orgrimmar — Sayoc (10s)
+  zone Orgrimmar
+  tip Sayoc (Arms of Legend, Valley of Honor) is the ONLY Horde trainer for Fist Weapons (10s) — Hanashi does not teach them.
+  note Eligible classes: Warrior, Hunter, Rogue, Shaman, Druid.
+  goto 81.5,19.6 "Orgrimmar - Sayoc (Fist Weapons)"

@@ -1,0 +1,16 @@
+guide weapon-masters/alliance-bows
+title Weapon Skill: Bows — Ilyenia Moonfire
+faction Alliance
+levels 1-60
+zone Darnassus
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords bow, bows, ilyenia moonfire, darnassus, weapon master
+why 10s — Darnassus only: Ilyenia Moonfire (Warrior's Terrace, 57.6, 46.7). Classes: Warrior, Hunter, Rogue.
+
+step Darnassus — Ilyenia Moonfire (10s)
+  zone Darnassus
+  tip Ilyenia Moonfire (Warrior's Terrace) is the ONLY Alliance trainer for Bows (10s).
+  note Eligible classes: Warrior, Hunter, Rogue.
+  goto 57.6,46.7 "Darnassus - Ilyenia Moonfire (Bows)"

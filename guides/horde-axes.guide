@@ -1,0 +1,16 @@
+guide weapon-masters/horde-axes
+title Weapon Skill: Axes (1H & 2H) — Sayoc, Hanashi
+faction Horde
+levels 1-60
+zone Orgrimmar
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords axe, axes, 1h axes, 2h axes, one-handed axes, two-handed axes, sayoc, hanashi, orgrimmar, weapon master
+why 10s each — Orgrimmar only: Sayoc or Hanashi (Valley of Honor, 81.5, 19.6). Classes: Warrior, Paladin, Hunter, Shaman.
+
+step Orgrimmar — Sayoc or Hanashi (10s each)
+  zone Orgrimmar
+  tip Sayoc and Hanashi (Arms of Legend, Valley of Honor) are the ONLY Horde trainers for One-Handed Axes (10s) and Two-Handed Axes (10s).
+  note Eligible classes: Warrior, Paladin, Hunter, Shaman.
+  goto 81.5,19.6 "Orgrimmar - Sayoc & Hanashi (1H & 2H Axes)"

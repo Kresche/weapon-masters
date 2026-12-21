@@ -1,0 +1,20 @@
+guide weapon-masters/alliance-crossbows
+title Weapon Skill: Crossbows — Woo Ping, Bixi Wobblebonk
+faction Alliance
+levels 1-60
+zone Stormwind City
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords crossbow, crossbows, woo ping, bixi wobblebonk, stormwind, ironforge, weapon master
+why 10s — Auto-routes to nearest: Stormwind (Woo Ping, 63.8, 69.0) or Ironforge (Bixi Wobblebonk, 62.2, 89.6).
+
+step Nearest Crossbow Trainer (10s)
+  zone Stormwind City
+  tip Crossbows cost 10s. Options: Stormwind (Woo Ping, Trade District 63.8, 69.0) or Ironforge (Bixi Wobblebonk, Military Ward 62.2, 89.6).
+  note Eligible classes: Warrior, Hunter, Rogue.
+  note Polestar automatically points to whichever city is fastest to reach from your location.
+  zone Stormwind City
+  goto 63.8,69.0 "Stormwind - Woo Ping (Crossbows)" nearest
+  zone Ironforge
+  goto 62.2,89.6 "Ironforge - Bixi Wobblebonk (Crossbows)" nearest

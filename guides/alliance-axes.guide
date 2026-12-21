@@ -1,0 +1,16 @@
+guide weapon-masters/alliance-axes
+title Weapon Skill: Axes (1H & 2H) — Buliwyf Stonehand
+faction Alliance
+levels 1-60
+zone Ironforge
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords axe, axes, 1h axes, 2h axes, one-handed axes, two-handed axes, buliwyf stonehand, ironforge, weapon master
+why 10s each — Ironforge only: Buliwyf Stonehand (Military Ward, 62.2, 89.6). Classes: Warrior, Paladin, Hunter, Shaman.
+
+step Ironforge — Buliwyf Stonehand (10s each)
+  zone Ironforge
+  tip Buliwyf Stonehand (Timberline Arms, Military Ward) is the ONLY Alliance trainer for One-Handed Axes (10s) and Two-Handed Axes (10s).
+  note Eligible classes: Warrior, Paladin, Hunter, Shaman.
+  goto 62.2,89.6 "Ironforge - Buliwyf Stonehand (1H & 2H Axes)"

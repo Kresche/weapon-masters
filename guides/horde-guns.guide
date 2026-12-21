@@ -1,0 +1,16 @@
+guide weapon-masters/horde-guns
+title Weapon Skill: Guns — Ansekhwa
+faction Horde
+levels 1-60
+zone Thunder Bluff
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords gun, guns, firearm, ansekhwa, thunder bluff, weapon master
+why 10s — Thunder Bluff only: Ansekhwa (Lower Rise, 40.9, 62.7). Classes: Warrior, Hunter, Rogue.
+
+step Thunder Bluff — Ansekhwa (10s)
+  zone Thunder Bluff
+  tip Ansekhwa (Lower Rise) is the ONLY Horde trainer for Guns (10s).
+  note Eligible classes: Warrior, Hunter, Rogue.
+  goto 40.9,62.7 "Thunder Bluff - Ansekhwa (Guns)"

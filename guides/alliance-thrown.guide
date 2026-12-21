@@ -1,0 +1,20 @@
+guide weapon-masters/alliance-thrown
+title Weapon Skill: Thrown — Bixi Wobblebonk, Ilyenia Moonfire
+faction Alliance
+levels 1-60
+zone Ironforge
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords thrown, throwing, throwing weapons, bixi wobblebonk, ilyenia moonfire, ironforge, darnassus, weapon master
+why 10s — Auto-routes to nearest: Ironforge (Bixi Wobblebonk, 62.2, 89.6) or Darnassus (Ilyenia Moonfire, 57.6, 46.7).
+
+step Nearest Thrown Weapon Trainer (10s)
+  zone Ironforge
+  tip Thrown costs 10s. Options: Ironforge (Bixi Wobblebonk, Military Ward 62.2, 89.6) or Darnassus (Ilyenia Moonfire, Warrior's Terrace 57.6, 46.7).
+  note Eligible classes: Warrior, Rogue.
+  note Polestar automatically points to whichever city is fastest to reach from where you stand.
+  zone Ironforge
+  goto 62.2,89.6 "Ironforge - Bixi Wobblebonk (Thrown)" nearest
+  zone Darnassus
+  goto 57.6,46.7 "Darnassus - Ilyenia Moonfire (Thrown)" nearest

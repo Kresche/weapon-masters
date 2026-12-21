@@ -1,0 +1,16 @@
+guide weapon-masters/horde-polearms
+title Weapon Skill: Polearms (Lvl 20) — Archibald
+faction Horde
+levels 20-60
+zone Undercity
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords polearm, polearms, spear, archibald, undercity, weapon master
+why 1g (Requires Level 20) — Undercity only: Archibald (War Quarter, 57.3, 32.8). Classes: Warrior, Paladin, Hunter.
+
+step Undercity — Archibald (1g, Level 20+)
+  zone Undercity
+  tip Archibald (War Quarter) is the ONLY Horde trainer for Polearms. Costs 1 gold and requires Level 20.
+  note Eligible classes: Warrior, Paladin, Hunter.
+  goto 57.3,32.8 "Undercity - Archibald (Polearms - 1g, Lvl 20)"

@@ -1,0 +1,16 @@
+guide weapon-masters/alliance-polearms
+title Weapon Skill: Polearms (Lvl 20) — Woo Ping
+faction Alliance
+levels 20-60
+zone Stormwind City
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords polearm, polearms, spear, woo ping, stormwind, weapon master
+why 1g (Requires Level 20) — Stormwind only: Woo Ping (Trade District, 63.8, 69.0). Classes: Warrior, Paladin, Hunter.
+
+step Stormwind — Woo Ping (1g, Level 20+)
+  zone Stormwind City
+  tip Woo Ping (Weller's Arsenal, Trade District) is the ONLY Alliance trainer for Polearms. Costs 1 gold and requires Level 20.
+  note Eligible classes: Warrior, Paladin, Hunter.
+  goto 63.8,69.0 "Stormwind - Woo Ping (Polearms - 1g, Lvl 20)"

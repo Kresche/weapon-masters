@@ -1,0 +1,16 @@
+guide weapon-masters/horde-maces
+title Weapon Skill: Maces (1H & 2H) — Ansekhwa
+faction Horde
+levels 1-60
+zone Thunder Bluff
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords mace, maces, 1h maces, 2h maces, one-handed maces, two-handed maces, ansekhwa, thunder bluff, weapon master
+why 10s each — Thunder Bluff only: Ansekhwa (Lower Rise, 40.9, 62.7). Classes: Warrior, Paladin, Rogue, Priest, Shaman, Druid.
+
+step Thunder Bluff — Ansekhwa (10s each)
+  zone Thunder Bluff
+  tip Ansekhwa (Lower Rise) is the ONLY Horde trainer for One-Handed Maces (10s) and Two-Handed Maces (10s).
+  note Eligible classes: Warrior, Paladin, Rogue (1H), Priest (1H), Shaman, Druid.
+  goto 40.9,62.7 "Thunder Bluff - Ansekhwa (1H & 2H Maces)"

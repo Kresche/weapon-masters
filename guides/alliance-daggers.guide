@@ -1,0 +1,21 @@
+guide weapon-masters/alliance-daggers
+title Weapon Skill: Daggers — Woo Ping, Bixi, Ilyenia
+faction Alliance
+levels 1-60
+zone Stormwind City
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords dagger, daggers, woo ping, bixi wobblebonk, ilyenia moonfire, stormwind, ironforge, darnassus, weapon master
+why 10s — Auto-routes to nearest: Stormwind (Woo Ping), Ironforge (Bixi Wobblebonk), or Darnassus (Ilyenia Moonfire).
+
+step Nearest Dagger Trainer (10s)
+  zone Stormwind City
+  tip Daggers cost 10s. Options: Stormwind (Woo Ping, 63.8, 69.0), Ironforge (Bixi Wobblebonk, 62.2, 89.6), or Darnassus (Ilyenia Moonfire, 57.6, 46.7).
+  note Eligible classes: Warrior, Hunter, Rogue, Priest, Shaman, Mage, Warlock, Druid.
+  zone Stormwind City
+  goto 63.8,69.0 "Stormwind - Woo Ping (Daggers)" nearest
+  zone Ironforge
+  goto 62.2,89.6 "Ironforge - Bixi Wobblebonk (Daggers)" nearest
+  zone Darnassus
+  goto 57.6,46.7 "Darnassus - Ilyenia Moonfire (Daggers)" nearest

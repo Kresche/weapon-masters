@@ -1,0 +1,26 @@
+guide weapon-masters/horde-master-index
+title All Weapon Masters & Skills (Horde Index)
+faction Horde
+levels 1-60
+zone Orgrimmar
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords weapon master, weapon trainer, skills, swords, axes, maces, daggers, bows, guns, crossbows, staves, polearms, fist weapons, thrown, sayoc, hanashi, ansekhwa, archibald
+why Complete Horde directory: Orgrimmar (Sayoc & Hanashi), Thunder Bluff (Ansekhwa), Undercity (Archibald). 10s each (Polearms 1g at lvl 20).
+
+step Orgrimmar — Sayoc & Hanashi (Valley of Honor)
+  zone Orgrimmar
+  tip Inside Arms of Legend (81.5, 19.6) for 10s each: Sayoc teaches 1H & 2H Axes, Bows, Daggers, Fist Weapons, Staves, Thrown. Hanashi teaches 1H & 2H Axes, Bows, Staves, Thrown.
+  note Tip: Search any weapon name (e.g. "Thrown") or trainer name in /polestar guides to open that skill's dedicated auto-routing guide.
+  goto 81.5,19.6 "Orgrimmar - Sayoc & Hanashi"
+
+step Thunder Bluff — Ansekhwa (Lower Rise)
+  zone Thunder Bluff
+  tip Ansekhwa (40.9, 62.7) trains for 10s each: Guns, 1H & 2H Maces, Staves.
+  goto 40.9,62.7 "Thunder Bluff - Ansekhwa (Guns, Maces, Staves)"
+
+step Undercity — Archibald (War Quarter)
+  zone Undercity
+  tip Archibald (57.3, 32.8) trains: 1H & 2H Swords (10s), Daggers (10s), Crossbows (10s), Polearms (1g, Lvl 20).
+  goto 57.3,32.8 "Undercity - Archibald (Swords, Daggers, Crossbows, Polearms)"

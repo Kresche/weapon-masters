@@ -1,0 +1,16 @@
+guide weapon-masters/alliance-guns
+title Weapon Skill: Guns — Buliwyf Stonehand
+faction Alliance
+levels 1-60
+zone Ironforge
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords gun, guns, firearm, buliwyf stonehand, ironforge, weapon master
+why 10s — Ironforge only: Buliwyf Stonehand (Military Ward, 62.2, 89.6). Classes: Warrior, Hunter, Rogue.
+
+step Ironforge — Buliwyf Stonehand (10s)
+  zone Ironforge
+  tip Buliwyf Stonehand (Timberline Arms, Military Ward) is the ONLY Alliance trainer for Guns (10s).
+  note Eligible classes: Warrior, Hunter, Rogue.
+  goto 62.2,89.6 "Ironforge - Buliwyf Stonehand (Guns)"

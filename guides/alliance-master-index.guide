@@ -1,0 +1,26 @@
+guide weapon-masters/alliance-master-index
+title All Weapon Masters & Skills (Alliance Index)
+faction Alliance
+levels 1-60
+zone Stormwind City
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords weapon master, weapon trainer, skills, swords, axes, maces, daggers, bows, guns, crossbows, staves, polearms, fist weapons, thrown, woo ping, buliwyf stonehand, bixi wobblebonk, ilyenia moonfire
+why Complete Alliance directory: Stormwind (Woo Ping), Ironforge (Buliwyf & Bixi), Darnassus (Ilyenia). 10s each (Polearms 1g at lvl 20).
+
+step Stormwind — Woo Ping (Trade District)
+  zone Stormwind City
+  tip Woo Ping (Weller's Arsenal, 63.8, 69.0) trains: 1H & 2H Swords (10s), Daggers (10s), Crossbows (10s), Staves (10s), Polearms (1g, Lvl 20).
+  note Tip: Search any weapon name (e.g. "Polearms") or trainer name in /polestar guides to open that skill's dedicated auto-routing guide.
+  goto 63.8,69.0 "Stormwind - Woo Ping (Swords, Daggers, Crossbows, Staves, Polearms)"
+
+step Ironforge — Buliwyf Stonehand & Bixi Wobblebonk
+  zone Ironforge
+  tip Inside Timberline Arms (Military Ward, 62.2, 89.6) for 10s each: Buliwyf teaches 1H & 2H Axes, 1H & 2H Maces, Guns, Fist Weapons. Bixi teaches Crossbows, Daggers, Thrown.
+  goto 62.2,89.6 "Ironforge - Buliwyf Stonehand & Bixi Wobblebonk"
+
+step Darnassus — Ilyenia Moonfire (Warrior's Terrace)
+  zone Darnassus
+  tip Ilyenia Moonfire (57.6, 46.7) trains for 10s each: Bows, Daggers, Fist Weapons, Staves, Thrown.
+  goto 57.6,46.7 "Darnassus - Ilyenia Moonfire (Bows, Daggers, Fist, Staves, Thrown)"

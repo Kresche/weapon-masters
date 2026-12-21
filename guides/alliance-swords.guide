@@ -1,0 +1,16 @@
+guide weapon-masters/alliance-swords
+title Weapon Skill: Swords (1H & 2H) — Woo Ping
+faction Alliance
+levels 1-60
+zone Stormwind City
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords sword, swords, 1h swords, 2h swords, one-handed swords, two-handed swords, woo ping, stormwind, weapon master
+why 10s each — Stormwind only: Woo Ping (Trade District, 63.8, 69.0). Classes: Warrior, Paladin, Hunter, Rogue, Mage, Warlock.
+
+step Stormwind — Woo Ping (10s each)
+  zone Stormwind City
+  tip Woo Ping (Weller's Arsenal, Trade District) is the ONLY Alliance trainer for One-Handed Swords (10s) and Two-Handed Swords (10s).
+  note Eligible classes: Warrior, Paladin, Hunter, Rogue (1H), Mage (1H), Warlock (1H).
+  goto 63.8,69.0 "Stormwind - Woo Ping (1H & 2H Swords)"

@@ -1,0 +1,19 @@
+guide weapon-masters/alliance-fist-weapons
+title Weapon Skill: Fist Weapons — Buliwyf, Ilyenia
+faction Alliance
+levels 1-60
+zone Ironforge
+category Miscellaneous
+kind misc
+folder Weapon Skills
+keywords fist, fist weapons, unarmed, buliwyf stonehand, ilyenia moonfire, ironforge, darnassus, weapon master
+why 10s — Auto-routes to nearest: Ironforge (Buliwyf Stonehand, 62.2, 89.6) or Darnassus (Ilyenia Moonfire, 57.6, 46.7).
+
+step Nearest Fist Weapons Trainer (10s)
+  zone Ironforge
+  tip Fist Weapons cost 10s. Options: Ironforge (Buliwyf Stonehand, Military Ward 62.2, 89.6) or Darnassus (Ilyenia Moonfire, Warrior's Terrace 57.6, 46.7).
+  note Eligible classes: Warrior, Hunter, Rogue, Shaman, Druid.
+  zone Ironforge
+  goto 62.2,89.6 "Ironforge - Buliwyf Stonehand (Fist Weapons)" nearest
+  zone Darnassus
+  goto 57.6,46.7 "Darnassus - Ilyenia Moonfire (Fist Weapons)" nearest
